@@ -7,6 +7,7 @@
   "description": "KAESEKRIEG: Claws of Marmalade - a ray-traced, blocky, cheese-fueled maze shooter",
   "scripts": {
     "start": "node tools/serve.mjs",
-    "tracker": "node tools/tracker/server.mjs"
+    "tracker": "node tools/tracker/server.mjs",
+    "tracker:record": "TRACKER_URL=\"${TRACKER_URL:-http://127.0.0.1:${TRACKER_PORT:-4780}/?poll&rec=1}\" node tools/tracker/bin/recorder.mjs"
   }
 }
